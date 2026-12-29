@@ -11,7 +11,7 @@ st.markdown(
 )
 
 st.markdown(
-    "<h2 style='text-align: center;'> Take ot apply your plant picture to classify it ! 🪴</h2>",
+    "<h2 style='text-align: center;'> Take or apply your plant picture to classify it ! 🪴</h2>",
     unsafe_allow_html=True ) 
 #--------------------------------------------------------------------------------------- 
 
