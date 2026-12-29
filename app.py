@@ -6,10 +6,13 @@ from PIL import Image, ImageOps
 st.set_page_config(page_title="Plant Doctor", page_icon="🌿")
 
 st.markdown(
-    "<h1 style='text-align: center;'>🌿 Plant Doctor</h1>",
+    "<h1 style='text-align: center;'> HELLO THERE 😊</h1>",
     unsafe_allow_html=True
 )
 
+st.markdown(
+    "<h2 style='text-align: center;'> Take ot apply your plant picture to classify it ! 🪴</h2>",
+    unsafe_allow_html=True
 #--------------------------------------------------------------------------------------- 
 
 if "show_camera" not in st.session_state:
